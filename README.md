@@ -1,4 +1,4 @@
-# ARP Spoofer (Lab Use Only)
+# ARP Spoofer
 
 A simple Python script using Scapy to demonstrate ARP spoofing / MITM between two hosts on an isolated lab network (e.g. VMware VMs).
 
