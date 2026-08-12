@@ -4,7 +4,7 @@ A simple Python script using Scapy to demonstrate ARP spoofing / MITM between tw
 
 ## Requirements
 - Python 3
-- `scapy` (`pip install scapy`)
+- `scapy` (`pipx install scapy`)
 - Root/Administrator privileges (required to send raw packets)
 
 ## Usage
